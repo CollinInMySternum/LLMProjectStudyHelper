@@ -1,4 +1,4 @@
-CS 3650 - LLM Project
+CS 3650 - Software Engineering Tools & Practices - Ohio University Spring '26
 
 Just a study helper application. Allows management and reasoning of tasks.
 
