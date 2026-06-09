@@ -1,4 +1,5 @@
 CS 3650 - Software Engineering Tools & Practices - Ohio University Spring '26
+This project was forked from my project under the Ohio University CS Organization.
 
 Just a study helper application. Allows management and reasoning of tasks.
 
